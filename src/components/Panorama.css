@@ -1,0 +1,85 @@
+.panorama {
+  position: absolute;
+  inset: -4%;
+  overflow: hidden;
+  filter: blur(3px);
+  z-index: 0;
+}
+
+.panorama__sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #2a0e10 0%,
+    #1a0d12 32%,
+    #120a0d 64%,
+    #0a0708 100%
+  );
+}
+
+.panorama__sun {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  width: 520px;
+  height: 520px;
+  transform: translateX(-50%);
+  background: radial-gradient(
+    circle,
+    rgba(255, 120, 90, 0.45),
+    rgba(229, 57, 53, 0.12) 45%,
+    rgba(229, 57, 53, 0) 70%
+  );
+  border-radius: 50%;
+}
+
+.panorama__layer {
+  position: absolute;
+  left: -6%;
+  right: -6%;
+  bottom: 0;
+  height: 70%;
+}
+
+.panorama__far {
+  opacity: 0.85;
+}
+.panorama__mid {
+  opacity: 0.95;
+}
+.panorama__near {
+  opacity: 1;
+}
+
+.panorama__fog {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(229, 57, 53, 0) 55%,
+    rgba(60, 20, 22, 0.35) 80%,
+    rgba(10, 7, 8, 0.6) 100%
+  );
+}
+
+.panorama__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 10, 0.55) 0%,
+    rgba(10, 10, 10, 0.35) 35%,
+    rgba(10, 10, 10, 0.65) 100%
+  );
+}
+
+.panorama__vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(10, 10, 10, 0) 45%,
+    rgba(10, 10, 10, 0.7) 100%
+  );
+}

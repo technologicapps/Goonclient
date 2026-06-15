@@ -1,0 +1,67 @@
+.gc-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  user-select: none;
+}
+
+.gc-logo__mark {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(150deg, var(--crimson), #8e1f1c);
+  box-shadow: var(--shadow-glow);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+  border-radius: var(--radius);
+}
+
+.gc-logo__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--text);
+  line-height: 1;
+}
+
+.gc-logo__accent {
+  color: var(--crimson);
+  margin-left: 0.35em;
+}
+
+.gc-logo__tagline {
+  margin-top: 6px;
+  font-size: 10px;
+  letter-spacing: 0.4em;
+  color: var(--text-faint);
+}
+
+/* sizes */
+.gc-logo--sm .gc-logo__mark {
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+}
+.gc-logo--sm .gc-logo__title {
+  font-size: 16px;
+}
+
+.gc-logo--md .gc-logo__mark {
+  width: 44px;
+  height: 44px;
+  font-size: 26px;
+}
+.gc-logo--md .gc-logo__title {
+  font-size: 24px;
+}
+
+.gc-logo--lg .gc-logo__mark {
+  width: 76px;
+  height: 76px;
+  font-size: 46px;
+  border-radius: var(--radius-lg);
+}
+.gc-logo--lg .gc-logo__title {
+  font-size: 46px;
+}
