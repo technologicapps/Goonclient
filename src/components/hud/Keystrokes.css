@@ -1,0 +1,42 @@
+.keystrokes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.keystrokes__row {
+  display: flex;
+  gap: 6px;
+}
+
+.keystroke {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  color: var(--text-dim);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: var(--shadow-soft);
+  transition: color var(--dur-fast) var(--ease-out-quart),
+    background var(--dur-fast) var(--ease-out-quart),
+    border-color var(--dur-fast) var(--ease-out-quart);
+}
+
+.keystroke--wide {
+  width: 98px;
+}
+
+.keystroke.is-pressed {
+  background: linear-gradient(150deg, var(--crimson), #b3231f);
+  border-color: var(--highlight);
+  color: #fff;
+  box-shadow: var(--shadow-glow);
+}

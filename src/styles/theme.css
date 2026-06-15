@@ -1,0 +1,98 @@
+:root {
+  /* ---- Brand palette ---- */
+  --bg-black: #0a0a0a;
+  --surface: #141414;
+  --surface-2: #1b1b1b;
+  --surface-3: #232323;
+  --crimson: #e53935;
+  --crimson-soft: rgba(229, 57, 53, 0.16);
+  --highlight: #ff4d4d;
+  --text: #f5f5f5;
+  --text-dim: #b5b5b5;
+  --text-faint: #7a7a7a;
+  --line: rgba(255, 255, 255, 0.08);
+
+  /* ---- Glass ---- */
+  --glass-bg: rgba(20, 20, 20, 0.55);
+  --glass-bg-strong: rgba(16, 16, 16, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 18px;
+
+  /* ---- Radius ---- */
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 19px;
+  --radius-xl: 24px;
+
+  /* ---- Shadows ---- */
+  --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 0 1px rgba(229, 57, 53, 0.35),
+    0 8px 30px rgba(229, 57, 53, 0.25);
+
+  /* ---- Motion ---- */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --dur-slow: 250ms;
+
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg-black);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 57, 53, 0.5);
+}
+
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  box-shadow: var(--shadow-soft);
+}
+
+.accent-text {
+  color: var(--crimson);
+}
+
+.mono-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}

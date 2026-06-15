@@ -1,0 +1,117 @@
+.mod-settings {
+  padding: 4px 2px;
+}
+
+.mod-settings__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mod-settings__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mod-settings__cat {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.mod-settings__desc {
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-dim);
+}
+
+.mod-settings__divider {
+  height: 1px;
+  background: var(--line);
+  margin: 12px 0 16px;
+}
+
+.mod-settings__list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mod-setting__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mod-setting__label {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.mod-setting__value {
+  font-size: 13px;
+  color: var(--crimson);
+  font-weight: 600;
+}
+
+.mod-setting__slider {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+}
+.mod-setting__slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--crimson);
+  box-shadow: 0 0 10px rgba(229, 57, 53, 0.6);
+  cursor: pointer;
+}
+.mod-setting__slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: none;
+  border-radius: 50%;
+  background: var(--crimson);
+  cursor: pointer;
+}
+
+.mod-setting__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mod-setting__opt {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-dim);
+  font-size: 12px;
+  transition: all var(--dur) var(--ease-out-quart);
+}
+.mod-setting__opt:hover {
+  color: var(--text);
+}
+.mod-setting__opt.is-active {
+  background: var(--crimson-soft);
+  border-color: var(--crimson);
+  color: var(--highlight);
+}
+
+.mod-settings__none {
+  font-size: 13px;
+  color: var(--text-faint);
+}
